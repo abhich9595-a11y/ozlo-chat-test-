@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <title>Ozlo Chat Test</title>
+</head>
+<body>
+  <h1>Ozlo Chat Test</h1>
+
+  <script type='text/javascript'>
+    function initEmbeddedMessaging() {
+      try {
+        embeddedservice_bootstrap.settings.language = 'en_US';
+        embeddedservice_bootstrap.init(
+          '00Dbb000007eZ1R',
+          'Ozlo_Web_Chat',
+          'https://ozlosleep--acspartial.sandbox.my.site.com/ESWOzloWebChat1778151306157',
+          {
+            scrt2URL: 'https://ozlosleep--acspartial.sandbox.my.salesforce-scrt.com'
+          }
+        );
+      } catch (err) {
+        console.error('Error loading Embedded Messaging: ', err);
+      }
+    };
+  </script>
+  <script type='text/javascript' src='https://ozlosleep--acspartial.sandbox.my.site.com/ESWOzloWebChat1778151306157/assets/js/bootstrap.min.js' onload='initEmbeddedMessaging()'></script>
+
+</body>
+</html>
